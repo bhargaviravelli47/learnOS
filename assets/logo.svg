@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="learnosGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#learnosGrad)"/>
+  <path d="M18 22.5C18 20.567 19.567 19 21.5 19H30.5C31.328 19 32 19.672 32 20.5V43.5C32 44.328 31.328 45 30.5 45H21.5C19.567 45 18 43.433 18 41.5V22.5Z" fill="#FFFFFF" fill-opacity="0.95"/>
+  <path d="M32 20.5C32 19.672 32.672 19 33.5 19H42.5C44.433 19 46 20.567 46 22.5V41.5C46 43.433 44.433 45 42.5 45H33.5C32.672 45 32 44.328 32 43.5V20.5Z" fill="#E0E7FF" fill-opacity="0.9"/>
+  <path d="M22.5 26H27.5M22.5 31H27.5M22.5 36H26" stroke="#2563EB" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M36.5 26H41.5M36.5 31H41.5M36.5 36H40" stroke="#7C3AED" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
